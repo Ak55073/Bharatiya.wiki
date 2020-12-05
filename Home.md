@@ -7,13 +7,13 @@
 > Name of the role must match(not case-sensitive) the user's playing status to assign the role. <br>
 > If the server has a **Cyberpunk** role and user playing status display **Cyberpunk 2077** then the role will not be assigned. <br>
 
-| Commands     | Permission     | Usages                                                    |
-| ------------ |--------------- | --------------------------------------------------------- |
-| help         | anyone         | Provide general information about bot and server.         |
-| suggest_bot  | anyone         | Can be used to send suggestions about the bot.            |
-| clear NUMBER | admin only     | Delete NUMBER of messages from a selected channel.        |
-| auto_role    | admin only     | Activate or Deactivate auto role feature.                 |      
-| change       | bot owner only | Can be used to change the playing status of the bot.      |
+| Commands     | Permission      | Usages                                                    |
+| ------------ |---------------- | --------------------------------------------------------- |
+| help         | anyone          | Provide general information about bot and server.         |
+| suggest_bot  | anyone          | Can be used to send suggestions about the bot.            |
+| clear NUMBER | manage messages | Delete NUMBER of messages from a selected channel.        |
+| auto_role    | admin only      | Activate or Deactivate auto role feature.                 |      
+| change       | bot owner only  | Can be used to change the playing status of the bot.      |
 
 ***
 
@@ -37,8 +37,8 @@
 | Commands             | Permission | Usages                                                                 |
 | -------------------- |----------- | ---------------------------------------------------------------------- |
 | set_self_assign      | admin only | Enable self-assignment channel.                                        |
-| maintain_self_assign | admin only | Automatically detects and fixes all errors in the self-assign channel. |
 | **help__self_assign**| anyone     | Display detailed information about this feature.                       |
+| maintain_self_assign | admin only | Automatically detects and fixes all errors in the self-assign channel. |
 | special_role         | admin only | Add or remove roles from special role list.                            |
 | remove_self_assign   | admin only | Disable self-assignment channel.                                       |      
 
@@ -57,12 +57,12 @@ So that Bharatiya can identify them as a streamer and detect their twitch userna
 | Commands                            | Permission | Usages                                                              |
 | ----------------------------------- |----------- | ------------------------------------------------------------------- |
 | set_twitch                          | admin only | Enable twitch notification in the server.                           |
-| twitch_block_user MENTION_USER(S)   | admin only | Block twitch notification for a particular member in the server.    |
-| twitch_unblock_user MENTION_USER(S) | admin only | Un-Block twitch notification for a particular member in the server. |
 | **help_twitch**                     | anyone     | Display detailed information about this feature.                    |
 | stream_add TWITCH_USER              | anyone     | Follow a twitch user who is not on the server.                      |
 | stream_remove TWITCH_USER           | anyone     | Un-follow a previously followed twitch user.                        |
-| check_stream TWITCH_USERNAME        | anyone     | Get real-time information about a twitch user. |
-| remove_twitch                       | admin only | Disable twitch notification in the server. | 
+| check_stream TWITCH_USERNAME        | anyone     | Get real-time information about a twitch user.                      |
+| twitch_block_user MENTION_USER(S)   | admin only | Block twitch notification for a particular member in the server.    |
+| twitch_unblock_user MENTION_USER(S) | admin only | Un-Block twitch notification for a particular member in the server. |
+| remove_twitch                       | admin only | Disable twitch notification in the server.                          | 
 
 
